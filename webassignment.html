@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Web Assignment</title>
+    <link rel="stylesheet" href="webassignment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-icon">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <h1>Student Profile</h1>
+            <p>Interactive Web Assignment</p>
+        </div>
+        
+        <div class="profile-content">
+            <div class="profile-item">
+                <div class="profile-label">Name:</div>
+                <div class="profile-value" id="name-value">Your Name</div>
+            </div>
+            
+            <div class="profile-item">
+                <div class="profile-label">Age:</div>
+                <div class="profile-value" id="age-value">18</div>
+            </div>
+            
+            <div class="profile-item">
+                <div class="profile-label">Course:</div>
+                <div class="profile-value" id="course-value">Web Development</div>
+            </div>
+            
+            <div class="profile-item">
+                <div class="profile-label">Status:</div>
+                <div class="profile-value">
+                    <div id="status-value" class="status-offline">
+                        <span class="status-dot"></span>
+                        <span id="status-text">Offline</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="buttons-container">
+                <button class="btn btn-login" id="login-btn">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Login
+                </button>
+                <button class="btn btn-logout" id="logout-btn" disabled>
+                    <i class="fas fa-sign-out-alt"></i>
+                    Logout
+                </button>
+                <button class="btn btn-change" id="change-btn">
+                    <i class="fas fa-exchange-alt"></i>
+                    Change Course
+                </button>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Web Assignment | Student Profile System</p>
+            <p>Click buttons to interact with the profile</p>
+        </div>
+    </div>
+    
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle"></i>
+        <span id="notification-text">Status changed to Online</span>
+    </div>
+
+    <script src="webassignment.js"></script>
+</body>
+</html>
